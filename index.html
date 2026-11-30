@@ -1863,8 +1863,6 @@ main > section.section.parking-section {
 #estacionamiento .parking-description{padding-inline:16px}
 .parking-zoom{display:block;width:100%;border:0;background:none;padding:0;cursor:zoom-in}
 .zoom-hint{font-size:.8rem;color:var(--olive);margin:10px 0 0}
-#floating-rsvp{position:fixed;z-index:50;bottom:calc(14px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);background:var(--olive);color:white;border:1px solid #fff5;border-radius:999px;padding:12px 22px;min-height:44px;text-decoration:none;font-size:.82rem;white-space:nowrap;box-shadow:0 4px 16px #25311f30}
-html.con-bienvenida #floating-rsvp{display:none!important}
 #parking-dialog{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#222;color:white;overflow:auto;overscroll-behavior:contain}
 #parking-dialog::backdrop{background:#222}
 #parking-dialog .zoom-tools{position:sticky;top:0;left:0;z-index:2;display:flex;justify-content:center;gap:8px;padding:10px;background:#222}
@@ -1949,8 +1947,8 @@ html.con-bienvenida #bienvenida-invitacion{display:flex}
 </div></div></section>
 <section aria-labelledby="parking-title" class="section parking-section" id="estacionamiento">
   <div class="parking-inner reveal">
-    <h2 id="parking-title">Estacionamiento</h2><div class="fine-rule"></div><p class="parking-description">Consulten el croquis para localizar la entrada al estacionamiento o abran la ruta en Google Maps.</p>
-    <button type="button" class="parking-zoom" id="parking-zoom" aria-label="Ampliar croquis"><img class="parking-map" src="/imagenes/croquis-estacionamiento.png" alt="Croquis ilustrado con la entrada al estacionamiento para invitados" loading="lazy" width="1665" height="896"/></button><p class="zoom-hint">Toquen el croquis para ampliarlo.</p>
+    <h2 id="parking-title">Estacionamiento</h2><div class="fine-rule"></div><p class="parking-description">Para su comodidad, la iglesia cuenta con un amplio estacionamiento en la parte posterior.</p>
+    <button type="button" class="parking-zoom" id="parking-zoom" aria-label="Ampliar croquis"><img class="parking-map" src="/imagenes/croquis-estacionamiento.png" alt="Croquis ilustrado con la entrada al estacionamiento para invitados" loading="lazy" width="1665" height="896"/></button>
     <a class="map-link parking-button" href="https://www.google.com/maps/dir/?api=1&amp;destination=19.050305%2C-98.298482&amp;travelmode=driving" target="_blank" rel="noopener noreferrer" aria-label="Cómo llegar al estacionamiento en Google Maps">Cómo llegar al estacionamiento</a>
   </div>
 </section>
@@ -2316,13 +2314,9 @@ const observer='IntersectionObserver' in window?new IntersectionObserver(entries
 })();
 </script>
 
-<a id="floating-rsvp" href="#confirmacion" hidden>Confirmar asistencia</a>
 <dialog id="parking-dialog" aria-label="Croquis del estacionamiento ampliado"><div class="zoom-tools"><button type="button" id="zoom-out" aria-label="Reducir">−</button><button type="button" id="zoom-in" aria-label="Ampliar">+</button><button type="button" id="zoom-close">Cerrar</button></div><img id="parking-full" alt="Croquis del estacionamiento ampliado"/></dialog>
 <script id="mejoras-logistica-js">
 (function(){
- const floating=document.getElementById('floating-rsvp'), hero=document.querySelector('.hero'), rsvp=document.getElementById('confirmacion');
- function update(){floating.hidden=!(hero.getBoundingClientRect().bottom<=0 && rsvp.getBoundingClientRect().top>=window.innerHeight && !document.documentElement.classList.contains('con-bienvenida'));}
- window.addEventListener('scroll',update,{passive:true});window.addEventListener('resize',update);new MutationObserver(update).observe(document.documentElement,{attributes:true,attributeFilter:['class']});update();
  const dialog=document.getElementById('parking-dialog'), full=document.getElementById('parking-full');let zoom=1;
  function resize(){full.style.width=(zoom*100)+'%';}
  document.getElementById('parking-zoom').addEventListener('click',()=>{full.src=document.querySelector('.parking-map').src;zoom=1;resize();dialog.showModal();dialog.scrollTop=0;dialog.scrollLeft=0;});
