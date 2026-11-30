@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="#f5eee6" name="theme-color"/><meta content="Loly &amp; Rodo · 10 de abril de 2027 · Cholula, Puebla" name="description"/><meta content="noindex,nofollow" name="robots"/><title>Loly &amp; Rodo | 10.04.2027</title>
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="#596348" name="theme-color"/><meta content="Loly &amp; Rodo · 10 de abril de 2027 · Cholula, Puebla" name="description"/><meta content="noindex,nofollow" name="robots"/><title>Loly &amp; Rodo | 10.04.2027</title>
 <!-- Vista previa para WhatsApp y redes sociales -->
 <meta property="og:type" content="website"/>
 <meta property="og:site_name" content="Boda Loly &amp; Rodo"/>
@@ -1813,7 +1813,7 @@ main > section.section.parking-section {
   max-width: 880px;
   height: auto;
   margin: 0 auto;
-  filter: brightness(.92);
+  filter: none;
   border-radius: 8px;
   box-shadow: 0 12px 32px rgba(49, 55, 39, .10);
 }
@@ -1855,6 +1855,22 @@ main > section.section.parking-section {
 <style id="timeline-botones-verdes">
 #detalles .event .info .map-link { background: var(--olive) !important; color: #fff !important; border-color: var(--olive) !important; }
 #detalles .event .info .map-link:hover { background: #414a35 !important; color: #fff !important; }
+</style>
+<style id="mejoras-logistica-2026">
+#detalles .event .info .map-link{font-size:.75rem;min-height:44px;display:inline-flex;align-items:center;justify-content:center;padding:10px 12px;line-height:1.3}
+#detalles .reception-note{font-weight:500;color:var(--olive)}
+#detalles .event .art{aspect-ratio:1.24}
+#estacionamiento .parking-description{padding-inline:16px}
+.parking-zoom{display:block;width:100%;border:0;background:none;padding:0;cursor:zoom-in}
+.zoom-hint{font-size:.8rem;color:var(--olive);margin:10px 0 0}
+.calendar-add{background:none;border:0;color:var(--olive);text-decoration:underline;text-underline-offset:4px;padding:12px;margin-top:20px;cursor:pointer;font-size:.85rem}
+#floating-rsvp{position:fixed;z-index:50;bottom:calc(14px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);background:var(--olive);color:white;border:1px solid #fff5;border-radius:999px;padding:12px 22px;min-height:44px;text-decoration:none;font-size:.82rem;white-space:nowrap;box-shadow:0 4px 16px #25311f30}
+html.con-bienvenida #floating-rsvp{display:none!important}
+#parking-dialog{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#222;color:white;overflow:auto;overscroll-behavior:contain}
+#parking-dialog::backdrop{background:#222}
+#parking-dialog .zoom-tools{position:sticky;top:0;left:0;z-index:2;display:flex;justify-content:center;gap:8px;padding:10px;background:#222}
+#parking-dialog button{border:1px solid #aaa;background:#444;color:white;border-radius:8px;min-height:44px;padding:8px 15px;cursor:pointer}
+#parking-full{display:block;width:100%;max-width:none;height:auto;margin:auto;touch-action:pan-x pan-y pinch-zoom}
 </style>
 </head><body>
 <style id="bienvenida-invitacion-estilos">
@@ -1906,40 +1922,40 @@ html.con-bienvenida #bienvenida-invitacion{display:flex}
 
 <header aria-label="Portada" class="hero"><div class="hero-inner"><h1>LOLY <em>&amp;</em> RODO</h1><div aria-label="10 de Abril del 2027" class="hero-date hero-date-ornament"><span aria-hidden="true" class="date-line"></span><span class="date-copy">10 de Abril del 2027</span><span aria-hidden="true" class="date-line"></span></div></div><a aria-label="Desliza hacia abajo para ver la invitación" class="scroll-cue" href="#contenido"><span>DESLIZA</span><svg aria-hidden="true" height="22" viewbox="0 0 24 24" width="22"><path d="m5 9 7 7 7-7" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path></svg></a></header>
 <main id="contenido">
-<section aria-labelledby="count-title" class="section wrap reveal countdown-section" id="cuenta-regresiva"><h2 class="titulo-seccion" id="count-title">Nuestro gran día</h2><div class="fine-rule"></div><p class="countdown-date">10 de abril de 2027</p><div aria-label="Tiempo restante para la boda" class="countdown"><div class="count"><strong id="days">—</strong><span>Días</span></div><div class="count"><strong id="hours">—</strong><span>Horas</span></div><div class="count"><strong id="minutes">—</strong><span>Minutos</span></div><div class="count"><strong id="seconds">—</strong><span>Segundos</span></div></div></section>
+<section aria-labelledby="count-title" class="section wrap reveal countdown-section" id="cuenta-regresiva"><h2 class="titulo-seccion" id="count-title">Nuestro gran día</h2><div class="fine-rule"></div><p class="countdown-date">10 de abril de 2027</p><div aria-label="Tiempo restante para la boda" class="countdown"><div class="count"><strong id="days">—</strong><span>Días</span></div><div class="count"><strong id="hours">—</strong><span>Horas</span></div><div class="count"><strong id="minutes">—</strong><span>Minutos</span></div><div class="count"><strong id="seconds">—</strong><span>Segundos</span></div></div><button type="button" id="calendar-add" class="calendar-add">Agregar al calendario</button></section>
 <section aria-label="Invitación especial" class="section invitation invitation-chapter" id="invitados"><div class="invitation-three-cards wrap"><article class="invitation-paper-card invitation-main-card reveal"><div class="invitation-chapter-inner"><div class="invitation-chapter-copy">
 <div aria-hidden="true" class="editorial-topline"><span></span><span aria-label="Monograma L y R entrelazadas" class="editorial-monogram" role="img"><svg aria-hidden="true" class="lr-monogram-svg" focusable="false" viewbox="0 0 170 170" xmlns="http://www.w3.org/2000/svg"><text class="lr-letter lr-letter-l" x="15" y="112">L</text><text class="lr-letter lr-letter-r" x="60" y="148">R</text></svg></span><span></span></div><h2 class="editorial-title">Hay momentos que<br/><em>se viven juntos.</em></h2><div aria-hidden="true" class="editorial-divider"></div>
 <p class="invite-message">Hay momentos en la vida que se vuelven aún más especiales al compartirlos con las personas que queremos. Hoy celebramos el comienzo de una nueva etapa y nos llena de alegría poder vivirla junto a ustedes.</p>
 <p class="invitation-chapter-second" id="invite-message">Nos dará mucho gusto que sean parte de este día tan especial para nosotros.</p>
 </div>
 <div class="invitation-chapter-addressee"><span class="invitation-chapter-to">CON MUCHO CARIÑO PARA</span><ul aria-label="Personas invitadas" class="invite-names" id="invite-names"></ul></div>
-<p class="note" id="invite-note">Los nombres de tu invitación aparecerán aquí al abrir tu enlace personalizado.</p>
+<p class="note" id="invite-note">Los nombres de su invitación aparecerán aquí al abrir su enlace personalizado.</p>
 </div></article></div></section>
 <section aria-labelledby="parents-title" class="section garden-info-section garden-parents" id="padres"><div class="garden-info-inner wrap reveal"><article class="invitation-paper-card invitation-parents-card reveal">
 <h2 class="parents-blessing" id="parents-title">Con el amor de Dios y de nuestros papás.</h2>
 <div class="parent-names"><div class="parent-group"><div aria-hidden="true" class="parents-fine-rule"></div><p>Maria del Rosario Audirac Cabello</p><p>Jorge Torres Mendivil</p></div>
 <div class="parent-group"><div aria-hidden="true" class="parents-fine-rule"></div><p>Maria de las Nieves Kirn Rodoreda</p><p>Rodolfo Flores Frias</p></div></div>
 </article></div></section>
+<section aria-labelledby="details-title" class="section details" id="detalles"><div class="wrap reveal"><h2 class="titulo-seccion" id="details-title">Itinerario</h2><div class="fine-rule"></div><div class="timeline">
+<article class="event"><div class="art"><img alt="Dibujo de la Parroquia de San Andrés Apóstol" loading="lazy" src="imagenes/recurso_11.jpg"/></div><div class="dot"></div><div class="info"><div class="eyebrow">Ceremonia religiosa</div><h3>Parroquia de<br/>San Andrés Apóstol</h3><p class="time">2:00 pm</p><p>San Andrés Cholula<br/>Puebla</p><a class="map-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Parroquia%20de%20San%20Andr%C3%A9s%20Ap%C3%B3stol%2C%20San%20Andr%C3%A9s%20Cholula%2C%20Puebla%2C%20M%C3%A9xico&amp;travelmode=driving" rel="noopener noreferrer" target="_blank">Ver ubicación</a></div></article>
+<article class="event"><div class="art"><img alt="Personas bailando en acuarela" loading="lazy" src="imagenes/recurso_12.jpg"/></div><div class="dot"></div><div class="info"><div class="eyebrow">Recepción</div><h3>Jardín Remedios<br/>Posada Señorial</h3><p class="reception-note">Al término de la ceremonia</p><p>San Andrés Cholula<br/>Puebla</p><a class="map-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Jard%C3%ADn%20Remedios%20Posada%20Se%C3%B1orial%2C%20San%20Andr%C3%A9s%20Cholula%2C%20Puebla%2C%20M%C3%A9xico&amp;travelmode=driving" rel="noopener noreferrer" target="_blank">Ver ubicación</a></div></article>
+</div></div></section>
+<section aria-labelledby="parking-title" class="section parking-section" id="estacionamiento">
+  <div class="parking-inner reveal">
+    <h2 id="parking-title">Estacionamiento</h2><div class="fine-rule"></div><p class="parking-description">Consulten el croquis para localizar la entrada al estacionamiento o abran la ruta en Google Maps.</p>
+    <button type="button" class="parking-zoom" id="parking-zoom" aria-label="Ampliar croquis"><img class="parking-map" src="/imagenes/croquis-estacionamiento.png" alt="Croquis ilustrado con la entrada al estacionamiento para invitados" loading="lazy" width="1665" height="896"/></button><p class="zoom-hint">Toquen el croquis para ampliarlo.</p>
+    <a class="map-link parking-button" href="https://www.google.com/maps/dir/?api=1&amp;destination=19.050305%2C-98.298482&amp;travelmode=driving" target="_blank" rel="noopener noreferrer" aria-label="Cómo llegar al estacionamiento en Google Maps">Cómo llegar al estacionamiento</a>
+  </div>
+</section>
 <section aria-labelledby="dress-title" class="garden-info-section garden-dress" id="codigo-vestimenta">
 <div class="garden-info-inner wrap reveal">
 <div class="dress-simple-content">
-<h2 class="dress-simple-title titulo-seccion" id="dress-title">Dresscode</h2><div aria-hidden="true" class="fine-rule"></div><p class="dresscode-subtitle">Formal</p>
+<h2 class="dress-simple-title titulo-seccion" id="dress-title">Código de vestimenta</h2><div aria-hidden="true" class="fine-rule"></div><p class="dresscode-subtitle">Formal</p>
 <div class="dresscode-text-options"><p>Traje con corbata</p><p>Vestido largo o midi</p></div>
 </div>
 </div>
 </section>
-<section aria-labelledby="details-title" class="section details" id="detalles"><div class="wrap reveal"><h2 class="titulo-seccion" id="details-title">Itinerario</h2><div class="fine-rule"></div><div class="timeline">
-<article class="event"><div class="art"><img alt="Dibujo de la Parroquia de San Andrés Apóstol" loading="lazy" src="imagenes/recurso_11.jpg"/></div><div class="dot"></div><div class="info"><div class="eyebrow">Ceremonia religiosa</div><h3>Parroquia de<br/>San Andrés Apóstol</h3><p class="time">2:00 pm</p><p>San Andrés Cholula<br/>Puebla</p><a class="map-link" href="https://share.google/Mhm5NBDuQ7HLr5EzW" rel="noopener noreferrer" target="_blank">Ver ubicación</a></div></article>
-<article class="event"><div class="art"><img alt="Personas bailando en acuarela" loading="lazy" src="imagenes/recurso_12.jpg"/></div><div class="dot"></div><div class="info"><div class="eyebrow">Recepción</div><h3>Jardín Remedios<br/>Posada Señorial</h3><p>San Andrés Cholula<br/>Puebla</p><a class="map-link" href="https://share.google/Kg4JvuMIScvr4hI9h" rel="noopener noreferrer" target="_blank">Ver ubicación</a></div></article>
-</div></div></section>
-<section aria-label="Estacionamiento para invitados" class="section parking-section" id="estacionamiento">
-  <div class="parking-inner reveal">
-    <p class="parking-description">Consulta el croquis para localizar la entrada al estacionamiento o abre la ruta en Google Maps.</p>
-    <img class="parking-map" src="/imagenes/croquis-estacionamiento.png" alt="Croquis ilustrado con la entrada al estacionamiento para invitados" loading="lazy" width="1665" height="896"/>
-    <a class="map-link parking-button" href="https://www.google.com/maps/dir/?api=1&amp;destination=19.050305%2C-98.298482&amp;travelmode=driving" target="_blank" rel="noopener noreferrer" aria-label="Cómo llegar al estacionamiento en Google Maps">Cómo llegar al estacionamiento</a>
-  </div>
-</section>
-<section aria-labelledby="rsvp-title" class="section rsvp garden-info-section" id="confirmacion"><div class="wrap reveal rsvp2"><h2 class="titulo-seccion" id="rsvp-title">Confirma tu asistencia</h2><div class="fine-rule"></div><div class="rsvp2-card" id="rsvp-card"><noscript><div class="rsvp2-empty-text">Activa JavaScript para confirmar tu asistencia.</div></noscript></div></div></section>
+<section aria-labelledby="rsvp-title" class="section rsvp garden-info-section" id="confirmacion"><div class="wrap reveal rsvp2"><h2 class="titulo-seccion" id="rsvp-title">Confirmen su asistencia</h2><div class="fine-rule"></div><div class="rsvp2-card" id="rsvp-card"><noscript><div class="rsvp2-empty-text">Activen JavaScript para confirmar su asistencia.</div></noscript></div></div></section>
 <section aria-labelledby="gift-title" class="section gift reveal garden-info-section" id="regalos"><div class="wrap">
 <h2 class="titulo-seccion" id="gift-title">Mesa de regalos</h2><div class="fine-rule"></div>
 <p class="lead gift-message">El mejor regalo es compartir este día con ustedes. Si desean tener un detalle con nosotros, les compartimos nuestra cuenta bancaria.</p>
@@ -1950,10 +1966,10 @@ html.con-bienvenida #bienvenida-invitacion{display:flex}
 <li class="gift-row"><span class="gift-value">Rodolfo Flores Kirn</span></li>
 <li class="gift-row gift-row--clabe"><span class="gift-label">CLABE</span><span class="gift-value">012650015128918805</span></li>
 </ul>
-<p class="gift-message">Concepto: Regalo + tu nombre.</p>
+<p class="gift-message">Concepto: Regalo + su nombre.</p>
 <div aria-live="polite" class="sr-only" id="gift-status" role="status"></div>
-</div><div class="gift-wishes"><h3>Déjennos un mensaje</h3><p>Si lo desean, pueden escribirnos unas palabras para recordar este día.</p><form id="wedding-wishes-form"><label class="sr-only" for="wedding-wishes-text">Mensaje para los novios (opcional)</label><textarea id="wedding-wishes-text" maxlength="1500" placeholder="Escribe aquí tu mensaje para Loly y Rodo…"></textarea><button type="submit">Enviar mensaje</button><div aria-live="polite" class="gift-wishes-status" id="wedding-wishes-status" role="status"></div></form></div></div></section>
-</main><footer><div class="names">Loly &amp; Rodo</div><p>10 · 04 · 2027  |  Cholula, Puebla</p><p style="font-size:0.6rem;letter-spacing:0.025em;margin-top:28px;opacity:0.52;text-transform:none;font-style:normal;font-weight:300;">Desarrollado por los novios, con cariño.</p></footer>
+</div><div class="gift-wishes"><h3>Déjennos un mensaje</h3><p>Si lo desean, pueden escribirnos unas palabras para recordar este día.</p><form id="wedding-wishes-form"><label class="sr-only" for="wedding-wishes-text">Mensaje para los novios (opcional)</label><textarea id="wedding-wishes-text" maxlength="1500" placeholder="Escriban aquí su mensaje para Loly y Rodo…"></textarea><button type="submit">Enviar mensaje</button><div aria-live="polite" class="gift-wishes-status" id="wedding-wishes-status" role="status"></div></form></div></div></section>
+</main><footer><div class="names">Loly &amp; Rodo</div><p>10 · 04 · 2027  |  Cholula, Puebla</p><p style="font-size:0.75rem;letter-spacing:0.025em;margin-top:28px;opacity:0.75;text-transform:none;font-style:normal;font-weight:300;">Desarrollado por los novios, con cariño.</p></footer>
 
 
 
@@ -2098,7 +2114,7 @@ async function cargarNombresDesdeSheets() {
   } catch (error) {
     if (miCarga !== cargaActual) return;
     console.error('No fue posible consultar los nombres:', error);
-    if (note) note.textContent = 'No pudimos cargar los nombres. Intenta actualizar la página.';
+    if (note) note.textContent = 'No pudimos cargar los nombres. Intenten actualizar la página.';
     errorBienvenida('No pudimos cargar los nombres. Puedes reintentar.');
   }
 }
@@ -2126,7 +2142,7 @@ function renderRSVP(){
  function renderEmpty(){
   card.replaceChildren();
   const box=h('div','rsvp2-empty');box.innerHTML=ENV;
-  box.append(h('div','rsvp2-empty-title','Tu confirmación es personal'),h('div','rsvp2-empty-text','Abre tu enlace personalizado para confirmar la asistencia de las personas invitadas.'));
+  box.append(h('div','rsvp2-empty-title','Su confirmación es personal'),h('div','rsvp2-empty-text','Abran su enlace personalizado para confirmar la asistencia de las personas invitadas.'));
   card.append(box);
  }
 
@@ -2134,7 +2150,7 @@ function renderRSVP(){
   card.replaceChildren();
   const form=h('form','rsvp2-form rsvp-simple');form.noValidate=true;
   const head=h('div','rsvp2-intro');
-  head.append(h('span','rsvp2-for','Invitación para'),h('p','rsvp-simple-hint','Por favor, indícanos quiénes nos acompañarán.'));
+  head.append(h('span','rsvp2-for','Invitación para'),h('p','rsvp-simple-hint','Por favor, indíquennos quiénes nos acompañarán.'));
   form.append(head);
   const list=h('ul','rsvp-simple-list');const rows=new Map();
   guests.forEach((g,i)=>{
@@ -2152,7 +2168,7 @@ function renderRSVP(){
    const dietCheck=document.createElement('input');dietCheck.type='checkbox';dietCheck.checked=Boolean(dietaryRestrictions[g.id]);
    dietLabel.append(dietCheck,document.createTextNode('Restricción alimenticia'));
    const dietText=h('textarea','rsvp-diet-detail');dietText.rows=2;dietText.maxLength=500;
-   dietText.placeholder='Especifica alergias, intolerancias u otras restricciones…';
+   dietText.placeholder='Especifiquen alergias, intolerancias u otras restricciones…';
    dietText.setAttribute('aria-label','Restricción alimenticia de '+g.name);
    dietText.value=dietaryRestrictions[g.id]||'';dietText.hidden=!dietCheck.checked;
    dietCheck.addEventListener('change',()=>{dietText.hidden=!dietCheck.checked;if(!dietCheck.checked){dietText.value='';delete dietaryRestrictions[g.id];}else{dietText.focus();}});
@@ -2166,7 +2182,7 @@ function renderRSVP(){
   const submit=h('button','rsvp2-submit',family&&family.rsvpAbierto===false?'Confirmaciones cerradas':'Enviar confirmación');submit.type='submit';submit.disabled=Boolean(family&&family.rsvpAbierto===false);
   const status=h('div','rsvp2-status');status.setAttribute('role','status');status.setAttribute('aria-live','polite');
   foot.append(sumText,submit,status);
-  if(PREVIEW)foot.append(h('div','rsvp2-preview','Vista previa: tus respuestas todavía no se guardan.'));
+  if(PREVIEW)foot.append(h('div','rsvp2-preview','Vista previa: sus respuestas todavía no se guardan.'));
   if(family&&family.rsvpAbierto===false)foot.append(h('div','rsvp2-preview','El periodo de confirmaciones ha cerrado.'));
   form.append(foot);card.append(form);
   function sync(){
@@ -2201,7 +2217,7 @@ function renderRSVP(){
     if(family){family.responded=true;family.guests.forEach(g=>{g.attending=answers[g.id]==='yes';g.dietaryRestriction=answers[g.id]==='yes'?(dietaryRestrictions[g.id]||'').trim():'';});}
     renderThanks();
    }catch(error){
-    status.textContent='No pudimos guardar tu respuesta. Inténtalo de nuevo en unos minutos.';status.classList.add('is-error');
+    status.textContent='No pudimos guardar su respuesta. Inténtenlo de nuevo en unos minutos.';status.classList.add('is-error');
     submit.disabled=false;submit.removeAttribute('aria-busy');submit.textContent='Enviar confirmación';
    }
   });
@@ -2219,7 +2235,7 @@ function renderRSVP(){
   }else{
    box.append(h('div','rsvp2-thanks-text','Lamentamos que no puedan acompañarnos, pero agradecemos mucho que nos avisaran.'));
   }
-  if(!family||family.rsvpAbierto!==false){const edit=h('button','rsvp2-edit','Modificar mi respuesta');edit.type='button';edit.addEventListener('click',renderForm);box.append(edit);}
+  if(!family||family.rsvpAbierto!==false){const edit=h('button','rsvp2-edit','Modificar nuestra respuesta');edit.type='button';edit.addEventListener('click',renderForm);box.append(edit);}
   if(PREVIEW)box.append(h('div','rsvp2-preview','Vista previa: esta respuesta todavía no se guardó.'));
   card.append(box);title.focus({preventScroll:true});
   card.scrollIntoView({block:'nearest',behavior:'smooth'});
@@ -2228,9 +2244,9 @@ function renderRSVP(){
  function renderConfirmed(){
   card.replaceChildren();
   const box=h('div','rsvp2-thanks');box.innerHTML=ENV;
-  const title=h('h3','','Ya has confirmado tu asistencia');title.tabIndex=-1;box.append(title);
+  const title=h('h3','','Ya han confirmado su asistencia');title.tabIndex=-1;box.append(title);
   const txt=h('div','rsvp2-thanks-text');
-  if(family&&family.rsvpAbierto===false){txt.textContent='El periodo de confirmaciones ha cerrado.';}else{const edit=h('button','rsvp2-edit','haz clic aquí');edit.type='button';edit.addEventListener('click',renderForm);txt.append('Si quieres cambiar tu respuesta, ',edit,'.');}box.append(txt);
+  if(family&&family.rsvpAbierto===false){txt.textContent='El periodo de confirmaciones ha cerrado.';}else{const edit=h('button','rsvp2-edit','hagan clic aquí');edit.type='button';edit.addEventListener('click',renderForm);txt.append('Si desean cambiar su respuesta, ',edit,'.');}box.append(txt);
   const ul=h('ul','rsvp2-roster');
   guests.forEach(g=>{
    const yes=answers[g.id]==='yes';
@@ -2260,9 +2276,9 @@ const observer='IntersectionObserver' in window?new IntersectionObserver(entries
  form.addEventListener('submit',async e=>{
   e.preventDefault();
   const message=field.value.trim();
-  if(!message){status.textContent='Escribe un mensaje antes de enviarlo.';field.focus();return;}
+  if(!message){status.textContent='Escriban un mensaje antes de enviarlo.';field.focus();return;}
   if(!slug||urlParams.has('demo')||!family||!family.guests||!family.guests.length){
-   status.textContent='Abre tu invitación personalizada para enviar un mensaje.';return;
+   status.textContent='Abran su invitación personalizada para enviar un mensaje.';return;
   }
   btn.disabled=true;status.textContent='Enviando…';
   try{
@@ -2277,7 +2293,7 @@ const observer='IntersectionObserver' in window?new IntersectionObserver(entries
    field.value='';status.textContent='¡Gracias por sus palabras!';
   }catch(err){
    console.error('Error al enviar mensaje:',err);
-   status.textContent='No se pudo enviar el mensaje. Inténtalo de nuevo.';
+   status.textContent='No se pudo enviar el mensaje. Inténtenlo de nuevo.';
   }finally{btn.disabled=false;}
  });
 })();
@@ -2301,4 +2317,23 @@ const observer='IntersectionObserver' in window?new IntersectionObserver(entries
 })();
 </script>
 
+<a id="floating-rsvp" href="#confirmacion" hidden>Confirmar asistencia</a>
+<dialog id="parking-dialog" aria-label="Croquis del estacionamiento ampliado"><div class="zoom-tools"><button type="button" id="zoom-out" aria-label="Reducir">−</button><button type="button" id="zoom-in" aria-label="Ampliar">+</button><button type="button" id="zoom-close">Cerrar</button></div><img id="parking-full" alt="Croquis del estacionamiento ampliado"/></dialog>
+<script id="mejoras-logistica-js">
+(function(){
+ const floating=document.getElementById('floating-rsvp'), hero=document.querySelector('.hero'), rsvp=document.getElementById('confirmacion');
+ function update(){floating.hidden=!(hero.getBoundingClientRect().bottom<=0 && rsvp.getBoundingClientRect().top>=window.innerHeight && !document.documentElement.classList.contains('con-bienvenida'));}
+ window.addEventListener('scroll',update,{passive:true});window.addEventListener('resize',update);new MutationObserver(update).observe(document.documentElement,{attributes:true,attributeFilter:['class']});update();
+ const dialog=document.getElementById('parking-dialog'), full=document.getElementById('parking-full');let zoom=1;
+ function resize(){full.style.width=(zoom*100)+'%';}
+ document.getElementById('parking-zoom').addEventListener('click',()=>{full.src=document.querySelector('.parking-map').src;zoom=1;resize();dialog.showModal();dialog.scrollTop=0;dialog.scrollLeft=0;});
+ document.getElementById('zoom-in').addEventListener('click',()=>{zoom=Math.min(4,zoom+.5);resize();});
+ document.getElementById('zoom-out').addEventListener('click',()=>{zoom=Math.max(1,zoom-.5);resize();});
+ document.getElementById('zoom-close').addEventListener('click',()=>dialog.close());
+ document.getElementById('calendar-add').addEventListener('click',()=>{
+ const lines=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Loly y Rodo//Boda//ES','CALSCALE:GREGORIAN','BEGIN:VEVENT','UID:boda-20270410@boda-rodoyloly.com','DTSTAMP:20261130T180000Z','DTSTART:20270410T200000Z','SUMMARY:Boda de Loly y Rodo','LOCATION:Parroquia de San Andrés Apóstol\\, San Andrés Cholula\\, Puebla','DESCRIPTION:Ceremonia religiosa a las 2:00 pm. Recepción al término de la ceremonia en Jardín Remedios - Posada Señorial.','END:VEVENT','END:VCALENDAR',''];
+ const url=URL.createObjectURL(new Blob([lines.join('\r\n')],{type:'text/calendar;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='Boda-Loly-y-Rodo.ics';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
+ });
+})();
+</script>
 </body></html>
