@@ -1863,7 +1863,6 @@ main > section.section.parking-section {
 #estacionamiento .parking-description{padding-inline:16px}
 .parking-zoom{display:block;width:100%;border:0;background:none;padding:0;cursor:zoom-in}
 .zoom-hint{font-size:.8rem;color:var(--olive);margin:10px 0 0}
-.calendar-add{background:none;border:0;color:var(--olive);text-decoration:underline;text-underline-offset:4px;padding:12px;margin-top:20px;cursor:pointer;font-size:.85rem}
 #floating-rsvp{position:fixed;z-index:50;bottom:calc(14px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);background:var(--olive);color:white;border:1px solid #fff5;border-radius:999px;padding:12px 22px;min-height:44px;text-decoration:none;font-size:.82rem;white-space:nowrap;box-shadow:0 4px 16px #25311f30}
 html.con-bienvenida #floating-rsvp{display:none!important}
 #parking-dialog{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#222;color:white;overflow:auto;overscroll-behavior:contain}
@@ -1922,7 +1921,7 @@ html.con-bienvenida #bienvenida-invitacion{display:flex}
 
 <header aria-label="Portada" class="hero"><div class="hero-inner"><h1>LOLY <em>&amp;</em> RODO</h1><div aria-label="10 de Abril del 2027" class="hero-date hero-date-ornament"><span aria-hidden="true" class="date-line"></span><span class="date-copy">10 de Abril del 2027</span><span aria-hidden="true" class="date-line"></span></div></div><a aria-label="Desliza hacia abajo para ver la invitación" class="scroll-cue" href="#contenido"><span>DESLIZA</span><svg aria-hidden="true" height="22" viewbox="0 0 24 24" width="22"><path d="m5 9 7 7 7-7" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path></svg></a></header>
 <main id="contenido">
-<section aria-labelledby="count-title" class="section wrap reveal countdown-section" id="cuenta-regresiva"><h2 class="titulo-seccion" id="count-title">Nuestro gran día</h2><div class="fine-rule"></div><p class="countdown-date">10 de abril de 2027</p><div aria-label="Tiempo restante para la boda" class="countdown"><div class="count"><strong id="days">—</strong><span>Días</span></div><div class="count"><strong id="hours">—</strong><span>Horas</span></div><div class="count"><strong id="minutes">—</strong><span>Minutos</span></div><div class="count"><strong id="seconds">—</strong><span>Segundos</span></div></div><button type="button" id="calendar-add" class="calendar-add">Agregar al calendario</button></section>
+<section aria-labelledby="count-title" class="section wrap reveal countdown-section" id="cuenta-regresiva"><h2 class="titulo-seccion" id="count-title">Nuestro gran día</h2><div class="fine-rule"></div><p class="countdown-date">10 de abril de 2027</p><div aria-label="Tiempo restante para la boda" class="countdown"><div class="count"><strong id="days">—</strong><span>Días</span></div><div class="count"><strong id="hours">—</strong><span>Horas</span></div><div class="count"><strong id="minutes">—</strong><span>Minutos</span></div><div class="count"><strong id="seconds">—</strong><span>Segundos</span></div></div></section>
 <section aria-label="Invitación especial" class="section invitation invitation-chapter" id="invitados"><div class="invitation-three-cards wrap"><article class="invitation-paper-card invitation-main-card reveal"><div class="invitation-chapter-inner"><div class="invitation-chapter-copy">
 <div aria-hidden="true" class="editorial-topline"><span></span><span aria-label="Monograma L y R entrelazadas" class="editorial-monogram" role="img"><svg aria-hidden="true" class="lr-monogram-svg" focusable="false" viewbox="0 0 170 170" xmlns="http://www.w3.org/2000/svg"><text class="lr-letter lr-letter-l" x="15" y="112">L</text><text class="lr-letter lr-letter-r" x="60" y="148">R</text></svg></span><span></span></div><h2 class="editorial-title">Hay momentos que<br/><em>se viven juntos.</em></h2><div aria-hidden="true" class="editorial-divider"></div>
 <p class="invite-message">Hay momentos en la vida que se vuelven aún más especiales al compartirlos con las personas que queremos. Hoy celebramos el comienzo de una nueva etapa y nos llena de alegría poder vivirla junto a ustedes.</p>
@@ -1936,6 +1935,14 @@ html.con-bienvenida #bienvenida-invitacion{display:flex}
 <div class="parent-names"><div class="parent-group"><div aria-hidden="true" class="parents-fine-rule"></div><p>Maria del Rosario Audirac Cabello</p><p>Jorge Torres Mendivil</p></div>
 <div class="parent-group"><div aria-hidden="true" class="parents-fine-rule"></div><p>Maria de las Nieves Kirn Rodoreda</p><p>Rodolfo Flores Frias</p></div></div>
 </article></div></section>
+<section aria-labelledby="dress-title" class="garden-info-section garden-dress" id="codigo-vestimenta">
+<div class="garden-info-inner wrap reveal">
+<div class="dress-simple-content">
+<h2 class="dress-simple-title titulo-seccion" id="dress-title">Código de vestimenta</h2><div aria-hidden="true" class="fine-rule"></div><p class="dresscode-subtitle">Formal</p>
+<div class="dresscode-text-options"><p>Traje con corbata</p><p>Vestido largo o midi</p></div>
+</div>
+</div>
+</section>
 <section aria-labelledby="details-title" class="section details" id="detalles"><div class="wrap reveal"><h2 class="titulo-seccion" id="details-title">Itinerario</h2><div class="fine-rule"></div><div class="timeline">
 <article class="event"><div class="art"><img alt="Dibujo de la Parroquia de San Andrés Apóstol" loading="lazy" src="imagenes/recurso_11.jpg"/></div><div class="dot"></div><div class="info"><div class="eyebrow">Ceremonia religiosa</div><h3>Parroquia de<br/>San Andrés Apóstol</h3><p class="time">2:00 pm</p><p>San Andrés Cholula<br/>Puebla</p><a class="map-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Parroquia%20de%20San%20Andr%C3%A9s%20Ap%C3%B3stol%2C%20San%20Andr%C3%A9s%20Cholula%2C%20Puebla%2C%20M%C3%A9xico&amp;travelmode=driving" rel="noopener noreferrer" target="_blank">Ver ubicación</a></div></article>
 <article class="event"><div class="art"><img alt="Personas bailando en acuarela" loading="lazy" src="imagenes/recurso_12.jpg"/></div><div class="dot"></div><div class="info"><div class="eyebrow">Recepción</div><h3>Jardín Remedios<br/>Posada Señorial</h3><p class="reception-note">Al término de la ceremonia</p><p>San Andrés Cholula<br/>Puebla</p><a class="map-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Jard%C3%ADn%20Remedios%20Posada%20Se%C3%B1orial%2C%20San%20Andr%C3%A9s%20Cholula%2C%20Puebla%2C%20M%C3%A9xico&amp;travelmode=driving" rel="noopener noreferrer" target="_blank">Ver ubicación</a></div></article>
@@ -1946,14 +1953,6 @@ html.con-bienvenida #bienvenida-invitacion{display:flex}
     <button type="button" class="parking-zoom" id="parking-zoom" aria-label="Ampliar croquis"><img class="parking-map" src="/imagenes/croquis-estacionamiento.png" alt="Croquis ilustrado con la entrada al estacionamiento para invitados" loading="lazy" width="1665" height="896"/></button><p class="zoom-hint">Toquen el croquis para ampliarlo.</p>
     <a class="map-link parking-button" href="https://www.google.com/maps/dir/?api=1&amp;destination=19.050305%2C-98.298482&amp;travelmode=driving" target="_blank" rel="noopener noreferrer" aria-label="Cómo llegar al estacionamiento en Google Maps">Cómo llegar al estacionamiento</a>
   </div>
-</section>
-<section aria-labelledby="dress-title" class="garden-info-section garden-dress" id="codigo-vestimenta">
-<div class="garden-info-inner wrap reveal">
-<div class="dress-simple-content">
-<h2 class="dress-simple-title titulo-seccion" id="dress-title">Código de vestimenta</h2><div aria-hidden="true" class="fine-rule"></div><p class="dresscode-subtitle">Formal</p>
-<div class="dresscode-text-options"><p>Traje con corbata</p><p>Vestido largo o midi</p></div>
-</div>
-</div>
 </section>
 <section aria-labelledby="rsvp-title" class="section rsvp garden-info-section" id="confirmacion"><div class="wrap reveal rsvp2"><h2 class="titulo-seccion" id="rsvp-title">Confirmen su asistencia</h2><div class="fine-rule"></div><div class="rsvp2-card" id="rsvp-card"><noscript><div class="rsvp2-empty-text">Activen JavaScript para confirmar su asistencia.</div></noscript></div></div></section>
 <section aria-labelledby="gift-title" class="section gift reveal garden-info-section" id="regalos"><div class="wrap">
@@ -2330,10 +2329,6 @@ const observer='IntersectionObserver' in window?new IntersectionObserver(entries
  document.getElementById('zoom-in').addEventListener('click',()=>{zoom=Math.min(4,zoom+.5);resize();});
  document.getElementById('zoom-out').addEventListener('click',()=>{zoom=Math.max(1,zoom-.5);resize();});
  document.getElementById('zoom-close').addEventListener('click',()=>dialog.close());
- document.getElementById('calendar-add').addEventListener('click',()=>{
- const lines=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Loly y Rodo//Boda//ES','CALSCALE:GREGORIAN','BEGIN:VEVENT','UID:boda-20270410@boda-rodoyloly.com','DTSTAMP:20261130T180000Z','DTSTART:20270410T200000Z','SUMMARY:Boda de Loly y Rodo','LOCATION:Parroquia de San Andrés Apóstol\\, San Andrés Cholula\\, Puebla','DESCRIPTION:Ceremonia religiosa a las 2:00 pm. Recepción al término de la ceremonia en Jardín Remedios - Posada Señorial.','END:VEVENT','END:VCALENDAR',''];
- const url=URL.createObjectURL(new Blob([lines.join('\r\n')],{type:'text/calendar;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='Boda-Loly-y-Rodo.ics';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
- });
 })();
 </script>
 </body></html>
