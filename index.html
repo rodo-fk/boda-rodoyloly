@@ -1993,7 +1993,13 @@ function showInvitation(data){
     li.textContent=typeof guest==='string'?guest:guest.name;
     names.append(li);
   }
-  message.textContent=String(data.message ?? '').trim()||DEFAULT_INVITE_MESSAGE;
+  const personalizedMessage=String(data.message ?? '').trim();
+  message.textContent=personalizedMessage||DEFAULT_INVITE_MESSAGE;
+  if(personalizedMessage){
+    message.style.setProperty('font-weight','600','important');
+  }else{
+    message.style.removeProperty('font-weight');
+  }
   note.hidden=true;
 }
 if(family)showInvitation(family);
